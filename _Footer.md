@@ -1,0 +1,1 @@
+Copyright © All Rights Reserved ® Created By Souvik Sankar Mitra. M.Tech (Geoinformatics) Indian Institute of Remote Sensing (https://souvikcv.000webhostapp.com/)
